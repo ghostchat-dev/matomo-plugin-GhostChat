@@ -1,0 +1,25 @@
+{
+    "name": "GhostChat",
+    "version": "0.1.0",
+    "description": "Adds a GhostChat tag to Tag Manager: lightweight live chat with no cookies, live on your site without editing its code.",
+    "keywords": ["chat", "livechat", "live-chat", "support", "widget", "tagmanager", "privacy"],
+    "license": "GPL-3.0+",
+    "homepage": "https://ghostchat.dev",
+    "category": "integration",
+    "authors": [
+        {
+            "name": "GhostChat",
+            "homepage": "https://ghostchat.dev"
+        }
+    ],
+    "support": {
+        "issues": "https://github.com/ghostchat-dev/matomo-plugin-GhostChat/issues",
+        "source": "https://github.com/ghostchat-dev/matomo-plugin-GhostChat"
+    },
+    "require": {
+        "matomo": ">=5.0.0,<7.0.0-b1",
+        "php": ">=7.2.5"
+    },
+    "onpremise-compatible": true,
+    "wordpress-compatible": true
+}

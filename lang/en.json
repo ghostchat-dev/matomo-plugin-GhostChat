@@ -1,0 +1,11 @@
+{
+    "GhostChat": {
+        "GhostChatTagName": "GhostChat",
+        "GhostChatTagDescription": "Adds the GhostChat live chat widget to your website.",
+        "GhostChatTagHelp": "Loads https://api.ghostchat.dev/widget.js with your Site ID. Give it the Pageview trigger. The chat sets no cookies and stores nothing in the visitor's browser until they open it. Mention GhostChat in your privacy notice, as you would for any chat on your site.",
+        "SiteIdTitle": "Site ID",
+        "SiteIdDescription": "In the GhostChat dashboard, open your site and copy its Site ID. You can also paste the whole installation code; only the Site ID is kept.",
+        "SiteIdPlaceholder": "cl...",
+        "SiteIdInvalid": "That doesn't look like a GhostChat Site ID. Site IDs start with cl."
+    }
+}
